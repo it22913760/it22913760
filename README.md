@@ -78,9 +78,3 @@ A networked multiplayer starter built using Unity Netcode.
 
 ---
 
-## 📈 GitHub Stats
-
-```md
-![Stats](https://github-readme-stats.vercel.app/api?username=it22913760&show_icons=true&theme=tokyonight)
-![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=it22913760&layout=compact&theme=tokyonight)
-
